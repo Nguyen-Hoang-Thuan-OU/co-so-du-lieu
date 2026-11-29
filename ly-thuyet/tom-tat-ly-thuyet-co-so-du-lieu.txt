@@ -26,8 +26,8 @@
 
 --------------------------------------------------------------------------------
 
-* Dữ liệu (Data): Là những thông tin nguyên thủy (thô), chưa qua xử lý, không có ý nghĩa rõ ràng.
-	- Có thể là số liệu, ký tự, hình ảnh, âm thanh, video hoặc bất kỳ dạng nào của thông tin chưa được xử lý.
+* Dữ liệu (Data): Là những thông tin nguyên thủy (thô), chưa qua xử lý, không có ý nghĩa rõ ràng và không có ngữ cảnh.
+	- Có thể là số liệu, ký tự, hình ảnh, âm thanh, video hoặc bất kỳ dạng nào của thông tin chưa được xử lý (chưa hiểu ý nghĩa nên sẽ không trở thành thông tin).
 	- Mô tả hình thức để thể hiện thông tin hay hoạt động nào đó lên những phương tiện mang tin (dữ liệu được thể hiện thông qua tờ giấy, bức ảnh, chiếc loa,...).
 	- Là những thông tin đã được đưa vào thiết bị lưu trữ.
 
@@ -51,15 +51,15 @@ Phân loại dữ liệu theo cấu trúc:
 		- Là các tập tin hình ảnh, âm thanh, văn bản,...
 		- Chiếm 80% tổng dữ liệu của doanh nghiệp.
 			+ Tốn nhiều dung lượng bộ nhớ.
-			+ Khó quản lý và bảo mật dữ liệu.
+			+ Khó quản lý và bảo mật.
 
 	2. Có cấu trúc (Structured): Dữ liệu ở định dạng chuẩn hoá để con người và phần mềm dễ dàng truy cập.
 		- Thường ở dạng bảng (Table), bao gồm các hàng (Row) và cột (Column) xác định rõ ràng các thuộc tính dữ liệu.
 		- Là các con số, chuỗi và ngày-tháng-năm.
 		- Chỉ chiếm 20% tổng dữ liệu của doanh nghiệp.
-			+ Đây là những giá trị thực sự có giá trị sử dụng.
+			+ Đây là những dữ liệu thực sự có giá trị sử dụng.
 			+ Tốn ít dung lượng bộ nhớ hơn.
-			+ Dễ dàng quản lý và bảo mật dữ liệu hơn.
+			+ Dễ dàng quản lý và bảo mật hơn.
 
 Khi dữ liệu được để lung tung sẽ giống như "mò kim đáy biển" vì chúng đang được tổ chức không theo cấu trúc.
 	- Nếu có một dữ liệu quan trọng cần lưu trữ, việc lưu trữ trong một nơi không có cấu trúc sẽ tiêu tốn rất nhiều thời gian trong việc tìm kiếm về sau này.
@@ -81,12 +81,12 @@ Mọi sự việc diễn ra xung quanh chúng ta đều tạo ra thông tin.
 				Con người
 				đến tham quan			Chuyển thành
 				trực tiếp			thông tin
-	"Hội An có Chùa Cầu --------------------> [Giác quan] ------------------> Não bộ
+	"Hội An có Chùa Cầu --------------------> (Giác quan) ------------------> Não bộ
 	với mái vòm cong				^
 	rất độc đáo"					|
 		|					|
 		|					|
-		--------------------------------> [Hình ảnh về Chùa Cầu]
+		--------------------------------> Hình ảnh về Chùa Cầu
 		   Thiết bị thu nhận tín hiệu
 		   (Máy ảnh, điện thoại...)
 
@@ -103,11 +103,11 @@ Mối quan hệ giữa thông tin và dữ liệu:
 			- Âm thanh: Sáng tác bài hát.
 			-> Chuyển thông tin thành dữ liệu dưới nhiều dạng khác nhau.
 
-		Ví dụ 2: Để tránh làm phiền người khác nơi đông người, để trao đổi thông tin, ta có thể sử dụng các dấu hiệu: gật/lắc đầu, mỉm cười,...
+		Ví dụ 2: Để tránh làm phiền người khác ở nơi công cộng, để trao đổi thông tin, ta có thể sử dụng các dấu hiệu: gật/lắc đầu, mỉm cười,...
 			-> Thông tin được trao đổi dưới nhiều dạng khác nhau.
 
 	- Dữ liệu -> Thông tin:
-		+ Dữ liệu là nguồn thông tin, có nhiều cách thức khác nhau để thể hiện thông tin, nên văn bản chữ và số, hình vẽ, hình ảnh, âm thanh, video,... đều là dữ liệu.
+		+ Dữ liệu là nguồn thông tin, có nhiều cách thức khác nhau để thể hiện thông tin, cho nên văn bản chữ và số, hình vẽ, hình ảnh, âm thanh, video,... đều là dữ liệu.
 		+ Từ dữ liệu có thể rút ra nhiều thông tin khác nhau nhờ vào quá trình xử lý.
 		(Một dữ liệu chứa nhiều thông tin.)
 
@@ -116,10 +116,10 @@ Mối quan hệ giữa thông tin và dữ liệu:
 			- Chủ nhà theo đuổi phong cách gì?
 			-> Rút ra được nhiều thông tin từ dữ liệu.
 
-		Ví dụ 2: Dũng gửi mảnh giấy (dữ liệu) cho Hoàng: "Tan học chờ tớ ở cổng trường nhé!".
+		Ví dụ 2: Dũng gửi mảnh giấy (dữ liệu) cho Hoàng: "Tan học, chờ tớ ở cổng trường nhé!".
 			- Dòng chữ trên mảnh giấy là dữ liệu văn bản, nội dung dòng chữ là thông tin (mảnh giấy là cách biểu diễn thông tin dưới dạng văn bản).
 			- Nếu Hoàng đọc được mảnh giấy, thông qua nét chữ, kiểu viết,... Hoàng sẽ biết là do Dũng gửi và Dũng muốn hẹn gặp mình ở cổng trường sau khi tan học.
-			- Nhưng nếu một người khác đọc mảnh giấy, người này sẽ không biết được người gửi và nhận là ai, chỉ biết có một cuộc hẹn diễn ra ở cổng trường khi tan học.
+			- Nhưng nếu một người lạ (không quen biết với Dũng và Hoàng) đọc mảnh giấy, người này sẽ không biết được người gửi và nhận là ai, chỉ biết có một cuộc hẹn diễn ra ở cổng trường khi tan học.
 			-> Rút ra được nhiều thông tin từ dữ liệu.
 
 		Ví dụ 3: Khi nghe một đoạn âm thanh (dữ liệu), ta có thể rút ra được những thông tin:
@@ -134,13 +134,15 @@ Mối quan hệ giữa thông tin và dữ liệu:
 
 --------------------------------------------------------------------------------
 
-* Thông tin hữu ích / Thông tin có giá trị gia tăng (Value added information): Các dữ liệu đã qua xử lý (phân loại, phân tích, sắp xếp, tổng hợp, tính toán, chọn lựa,...) để thu được những thông tin có giá trị cao hơn.
+* Thông tin hữu ích / Thông tin có giá trị gia tăng (Value added information): Các dữ liệu đã qua xử lý (chọn lựa, phân loại, phân tích, sắp xếp, tổng hợp, tính toán,...) sẽ thu được những thông tin có giá trị cao hơn.
 	- Khi dữ liệu được thu thập từ các nguồn khác nhau, nó cần được xử lý để loại bỏ nhiễu, đảm bảo tính chính xác và đáng tin cậy.
 	- Sau đó, phân tích dữ liệu có thể được thực hiện để tìm ra mẫu, xu hướng hoặc quan hệ giữa các yếu tố khác nhau.
 	- Thông qua quy trình phân tích, các phương pháp và công cụ thích hợp được áp dụng để giải mã dữ liệu và tạo ra thông tin ý nghĩa.
 	- Các kỹ thuật, như máy học, khai phá dữ liệu, phân tích thống kê và mô hình hóa, có thể được sử dụng để xác định các mẫu ẩn, tìm kiếm thông tin quan trọng và đưa ra dự đoán.
-	- Sau khi dữ liệu đã được xử lý và phân tích, các thông tin quan trọng và giá trị được tổng hợp lại thành một cách dễ hiểu.
+	- Sau khi dữ liệu đã được xử lý và phân tích, các thông tin quan trọng và giá trị được tổng hợp lại theo một cách dễ hiểu.
 	- Giúp mang lại hiểu biết và kiến thức để giải quyết vấn đề, đưa ra quyết định hoặc truyền đạt ý kiến.
+
+	-> Dữ liệu được xử lý theo nhiều cách để tạo ra thông tin có giá trị.
 
 	Ví dụ 1: Từ bảng điểm tổng kết các môn học của học sinh cả lớp, cần tìm ra 3 học sinh có điểm trung bình môn học cao nhất lớp để làm danh sách đề nghị nhà trường tuyên dương và khen thưởng.
 		- Thông tin đầu vào: Tên học sinh và điểm tổng kết các môn của học sinh.
@@ -159,6 +161,8 @@ Mối quan hệ giữa thông tin và dữ liệu:
 --------------------------------------------------------------------------------
 
 * Tri thức / Kiến thức (Knowledge): Là các hiểu biết hoặc kĩ năng về một điều gì đó, có được nhờ trải nghiệm thực tế hoặc học tập.
+	- Giúp đưa ra quyết định hoặc làm gì đó ở hiện tại hoặc tương lai (khác với Dữ liệu và Thông tin, vì chúng ở thời quá khứ).
+	- Có thể được thể hiện rõ ra bên ngoài hoặc ẩn đi (nằm trong đầu).
 
 ==========================================================================================
 
@@ -238,8 +242,9 @@ Khi lập trình, dữ liệu chỉ được lưu trữ tạm thời trong các 
 --------------------------------------------------------------------------------
 
 	* Data: Dữ liệu.
-	* Base: Nền tảng, khu vực, không gian.
-		-> Cơ sở dữ liệu / Không gian để lưu trữ dữ liệu.
+	* Base: Nền tảng, khu vực, không gian (hỗ trợ việc tổ chức, quản lý và truy xuất dữ liệu).
+		-> Nơi quản lý dữ liệu.
+
 * Cơ sở dữ liệu (Database - DB): Giống như một chiếc thùng hoặc tủ đồ, nơi chuyên được sử dụng để lưu những dữ liệu có tổ chức liên quan đến nhau (dữ liệu bên trong được cất một cách ngăn nắp trong các kệ - bảng).
 
 	- Là một tập hợp các dữ liệu...
@@ -278,10 +283,18 @@ Khi lập trình, dữ liệu chỉ được lưu trữ tạm thời trong các 
 
 ----------------------------------------
 
-"Một tập tin văn bản hoặc một bảng tính (Spreadsheet) chứa nhiều dữ liệu có được xem là cơ sở dữ liệu không?"
+"Vì sao không lưu trữ thông tin mà lại lưu trữ dữ liệu?"
+
+Dữ liệu (thô) có thể được sử dụng theo nhiều cách khác nhau để tạo ra thông tin mới, tuỳ theo từng nhu cầu cụ thể.
+
+	Ví dụ: Từ cùng một bộ dữ liệu về doanh số bán hàng, chúng ta có thể tạo ra thông tin về doanh số bán hàng theo tháng, theo quý, theo sản phẩm, theo khu vực,...
+
+----------------------------------------
+
+"Một tập tin văn bản (Flat File) hoặc một bảng tính (Spreadsheet) chứa nhiều dữ liệu có được xem là cơ sở dữ liệu không?"
 
 Có rất nhiều thảo luận về việc được hay không được xem là một cơ sở dữ liệu, nhưng hướng giải thích sau đây sẽ tập trung vào việc một tập tin dữ liệu (Flat File) không được xem là cơ sở dữ liệu.
-	- Là loại dữ liệu không có cấu trúc, hoặc kể cả khi một bảng tính có cấu trúc hàng và cột, nó vẫn không được xem là cơ sở dữ liệu.
+	- Là loại dữ liệu không có cấu trúc, hoặc kể cả khi một bảng tính (Spreadsheet) có cấu trúc hàng và cột, nó vẫn không được xem là cơ sở dữ liệu.
 	- Tập tin dữ liệu không chứa liên kết đến bất kì tập tin nào khác.
 	- Tại một thời điểm, chỉ cho phép duy nhất một người dùng tương tác.
 	- Không thể lựa chọn dữ liệu để hiển thị, chỉ được phép hoặc hiển thị hết hoặc không cho truy cập.
@@ -369,7 +382,7 @@ Phân loại mô hình cơ sở dữ liệu:
 Trong thời đại ngày nay, mọi hành xử của những ứng dụng mà chúng ta đang sử dụng, đằng sau nó hầu hết đều là cơ sở dữ liệu.
 	- Tất cả các lĩnh vực trong cuộc sống như kinh doanh, ngân hàng và tài chính, giáo dục, hành chính, giải trí..., đều phát sinh rất nhiều dữ liệu cần đến cơ sở dữ liệu.
 	- Thậm chí, trong dữ liệu lớn, trí tuệ nhân tạo..., cơ sở dữ liệu là điều bắt buộc phải có vì đây là cơ sở để khai thác, tìm quy luật và đưa ra quyết định.
-	- Để tương tác được với cơ sở dữ liệu (Server), ta sẽ có hai cách:
+	- Để tương tác được với cơ sở dữ liệu (Data Server), ta sẽ có hai cách:
 		1. Sử dụng ngôn ngữ lập trình để gọi đến cơ sở dữ liệu trong code.
 		2. Sử dụng câu lệnh / cú pháp để tương tác trực tiếp với dữ liệu.
 
@@ -1611,12 +1624,12 @@ Khi độ phức tạp của dữ liệu ngày càng tăng.
 
 * Lưu ý: Đôi khi, trong một số trường hợp, các thực thể tổng quát hoá và chuyên biệt hoá không được xem là Cha-Con.
 	- Đó là khi trong quá trình tổng quát hoá, một số thực thể biến mất hoàn toàn vì không có bất kì đặc điểm riêng nào so với những thực thể khác.
-	- Lúc này, thực thể được tổng quát hoá đang chứa mọi đặc điểm riêng của thực thể vừa biến mất (hai thực thể này có thể xem như đang hoà làm một).
+	- Lúc này, thực thể được tổng quát hoá đang chứa mọi đặc điểm riêng của thực thể vừa biến mất (hai thực thể này có thể xem như đang hoà làm một, có ý nghĩa tương đương nhau).
 	- Nhưng không thể gọi thực thể được tổng quát hoá là Cha của những thực thể khác, vì chưa chắc thực thể vừa biến mất đã đủ "tư cách" để làm Cha của những thực thể còn lại.
 
 	Ví dụ: Sự biến mất của thực thể trong quá trình tổng quát hoá.
 
-				-- Trước khi tổng quát hoá --
+				--- Trước khi tổng quát hoá ---
 
 		| XeMáy |			| XeKhách |―――――(SốChỗNgồi)
 		    |				     |
@@ -1629,7 +1642,7 @@ Khi độ phức tạp của dữ liệu ngày càng tăng.
 				(M̲ã̲, ThươngHiệu, Giá,...)
 
 
-				-- Sau khi tổng quát hoá --
+				--- Sau khi tổng quát hoá ---
 		[Thực thể XeMáy đã "hoà tan" do không có bất kì điểm riêng nào]
 
 		(SốChỗNgồi)
@@ -1841,6 +1854,11 @@ Khi độ phức tạp của dữ liệu ngày càng tăng.
 			SinhViên(M̲ã̲S̲V̲, TênSV, EmailSV)
 
 	- Giống như việc nhìn một lớp của lập trình hướng đối tượng (OOP).
+		+ Có tên lớp (tên bảng)
+		+ Có tên biến (tên cột)
+		+ Có kiểu dữ liệu của biến (miền dữ liệu)
+
+	->  Chỉ ra cách dữ liệu được lưu trữ.
 
 * Lược đồ cơ sở dữ liệu quan hệ (Relational Database Schema): Đảm nhận phần còn thiếu của RS khi giúp biểu diễn cấu trúc và mối quan hệ / kết nối giữa các bảng trong CSDL.
 	- Gồm nhiều lược đồ quan hệ (RS) để tạo thành một CSDL.
@@ -4322,7 +4340,7 @@ Câu lệnh của SQL là sự kết hợp giữa các từ khoá và các từ 
 		1. Từ khoá (Reserved): Là các từ khoá do SQL quy định sẵn (ví dụ: SELECT, FROM, WHERE,...).
 		2. Từ do người dùng định nghĩa (User-defined): Là tên do người dùng tự đặt và không bị trùng với từ khoá (ví dụ: tên bảng, tên cột, tên view...).
 
-	- Vì mục đích của cơ sở dữ liệu là để lưu trữ và cho phép tìm được càng nhiều dữ liệu càng tốt, nên đối với collation mặc định, SQL Server sẽ không phân biệt hoa/ thường.
+	- Vì mục đích của CSDL là để lưu trữ và cho phép tìm được càng nhiều dữ liệu càng tốt, nên đối với collation mặc định, SQL Server sẽ không phân biệt hoa/ thường.
 		+ Việc phân biệt hoa thường sẽ gây cản trở trong việc tìm kiếm.
 		+ Tuy nhiên, khuyến khích viết theo dạng chuẩn Backus–Naur (Backus–Naur form/ Backus normal form - BNF):
 			1. Các từ khoá của ngôn ngữ nên được viết in hoa.
@@ -4799,7 +4817,6 @@ Một câu truy vấn trong SQL có thể có tối đa sáu mệnh đề, nhưn
 		- Dấu | chỉ sự cho phép lựa chọn (hoặc).
 		- Dấu ngoặc vuông [] chỉ thành phần không bắt buộc (tuỳ chọn).
 		- Dấu ba chấm '...' chỉ sự lặp lại (0 hoặc nhiều lần).
-
 
 	* Cú pháp:
 
